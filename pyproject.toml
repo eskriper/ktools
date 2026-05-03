@@ -5,7 +5,8 @@ description = "Personal daily CLI tools"
 authors = [{name = "Kristian Marlowe Ole"}]
 dependencies = [
 "typer[all]",
-"rich"
+"rich",
+"pandas"
 ]
 requires-python = ">=3.9"
 [project.scripts]

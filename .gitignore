@@ -8,3 +8,6 @@ venv/
 dist/
 build/
 *.egg-info/
+
+*.csv
+*.csv#
