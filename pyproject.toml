@@ -1,0 +1,12 @@
+[project]
+name = "ktools"
+version = "0.1.0"
+description = "Personal daily CLI tools"
+authors = [{name = "Kristian Marlowe Ole"}]
+dependencies = [
+"typer[all]",
+"rich"
+]
+requires-python = ">=3.9"
+[project.scripts]
+ktools = "ktools.cli:app"
